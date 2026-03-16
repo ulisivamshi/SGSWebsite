@@ -31,8 +31,12 @@ export const Header = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a href="#home" onClick={(e) => scrollToSection(e, '#home')} className="flex items-center gap-3 group">
-            <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-purple-500/50">
-              <Gamepad2 className="w-7 h-7 text-white" />
+            <div className="w-12 h-12 rounded-xl flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_mobile-game-studio-21/artifacts/ahzde3lv_unnamed.png" 
+                alt="Stubborn Gaming Studios"
+                className="w-12 h-12 object-contain"
+              />
             </div>
             <div>
               <h1 className="text-xl font-bold text-white">Stubborn Gaming</h1>

@@ -2,10 +2,10 @@
 
 export const studioInfo = {
   name: "Stubborn Gaming Studios",
-  tagline: "Crafting Addictive Mobile Gaming Experiences",
+  tagline: "Crafting Amazing Casual and Puzzle Games",
   description: "We create fun, engaging mobile games that players around the world love to play every day.",
   email: "contact@stubborngamingstudios.com",
-  location: "India",
+  location: "Hyderabad, India",
   mission: "Our mission is to build fun, addictive, and memorable gaming experiences that players around the world love."
 };
 
@@ -13,35 +13,58 @@ export const games = [
   {
     id: 1,
     name: "Food Crash",
-    description: "A cute and addictive merge puzzle game where players combine delicious foods to create bigger and crazier dishes.",
-    downloads: "500K+",
-    rating: 4.5,
+    fullName: "Food Crash: Merge Food Puzzle",
+    description: "Food Crash is an addictive food puzzle game—match, drop, and evolve tasty treats from crispy fries to gooey donuts!",
+    downloads: "5K+",
+    rating: 4.6,
+    reviews: "38",
     platforms: ["Android", "iOS"],
-    playStoreLink: "#",
-    appStoreLink: "#",
+    playStoreLink: "https://play.google.com/store/apps/details?id=com.SGS.FoodCrash",
+    appStoreLink: "https://apps.apple.com/in/developer/stubborn-gaming-studios-llp/id1545884281",
+    icon: "https://play-lh.googleusercontent.com/Ax1RmaoA-719z2RdTx9JgZyc-7DtgySizR7f-7rucohZUiB0sFjLGrf0k6VbwQiNXWQ=w240-h480-rw",
     featured: true
   },
   {
     id: 2,
-    name: "Coming Soon",
-    description: "An exciting new game experience is on the way. Stay tuned for more updates!",
-    downloads: "TBA",
-    rating: 0,
+    name: "Submarine Master",
+    fullName: "Submarine Master for TikTok",
+    description: "Navigate through an endless underwater obstacle course! Dodge obstacles, collect fish and unlock new submarines.",
+    downloads: "5M+",
+    rating: 3.9,
+    reviews: "14.8K",
     platforms: ["Android", "iOS"],
-    playStoreLink: "#",
-    appStoreLink: "#",
-    featured: false
+    playStoreLink: "https://play.google.com/store/apps/details?id=com.STUBBORN.SubmarineGameTikTok",
+    appStoreLink: "https://apps.apple.com/in/developer/stubborn-gaming-studios-llp/id1545884281",
+    icon: "https://play-lh.googleusercontent.com/HphqrFZ3HbRrS2Wfk8jcVw4nU_QpHSuEtFkYU0BDIrepVUdPlrUxSHUsSmEuw-xYjug=w240-h480-rw",
+    featured: true
   },
   {
     id: 3,
-    name: "Coming Soon",
-    description: "Another amazing gaming adventure in development. Get ready for something special!",
-    downloads: "TBA",
-    rating: 0,
+    name: "2048 Balls",
+    fullName: "2048 Balls Game",
+    description: "Aim, drop and merge balls while having fun in this amazing 2048 merge game. Swipe to drop balls and merge them together!",
+    downloads: "50K+",
+    rating: 3.6,
+    reviews: "117",
     platforms: ["Android", "iOS"],
-    playStoreLink: "#",
-    appStoreLink: "#",
-    featured: false
+    playStoreLink: "https://play.google.com/store/apps/details?id=com.STUBBORN.Merge3DBalls2048",
+    appStoreLink: "https://apps.apple.com/in/developer/stubborn-gaming-studios-llp/id1545884281",
+    icon: "https://play-lh.googleusercontent.com/nuXzHSxCh1FkSV2bK03J2KNNNAAXfmqalUp-d-LTTwWXpW5YNlw1wSyj1CD5OczzgA=w240-h480-rw",
+    featured: true
+  },
+  {
+    id: 4,
+    name: "Spend Bill Gates Money",
+    fullName: "Spend Bill Gates Money",
+    description: "Spend all of Bill Gates money before time runs out! It's a fun simple idle game where you have 60 seconds to spend it all.",
+    downloads: "500K+",
+    rating: 3.6,
+    reviews: "2.23K",
+    platforms: ["Android", "iOS"],
+    playStoreLink: "https://play.google.com/store/apps/details?id=com.STUBBORN.SpendBillGatesMoney",
+    appStoreLink: "https://apps.apple.com/in/developer/stubborn-gaming-studios-llp/id1545884281",
+    icon: "https://play-lh.googleusercontent.com/cwsJC3XDq37uEVwWV3w2H-5dDyHRUu6S4uGww-BA6gUz8bCTfii0bYwfy6fFBSe3mg=w240-h480-rw",
+    featured: true
   }
 ];
 
@@ -79,15 +102,29 @@ export const services = [
 ];
 
 export const socialLinks = [
-  { name: "Twitter", url: "#", icon: "twitter" },
-  { name: "LinkedIn", url: "#", icon: "linkedin" },
-  { name: "Instagram", url: "#", icon: "instagram" },
+  { name: "LinkedIn", url: "https://in.linkedin.com/company/stubborn-gaming-studios", icon: "linkedin" },
+  { name: "Instagram", url: "https://www.instagram.com/stubborngamingstudios/", icon: "instagram" },
   { name: "Discord", url: "#", icon: "messageCircle" }
 ];
+
+export const storeLinks = {
+  playStore: "https://play.google.com/store/apps/dev?id=5285270778116080781",
+  appStore: "https://apps.apple.com/in/developer/stubborn-gaming-studios-llp/id1545884281"
+};
 
 export const navLinks = [
   { name: "Home", href: "#home" },
   { name: "Games", href: "#games" },
   { name: "Services", href: "#services" },
+  { name: "Clients", href: "#clients" },
   { name: "Contact", href: "#contact" }
+];
+
+export const clients = [
+  { id: 1, name: "Client 1", logo: "" },
+  { id: 2, name: "Client 2", logo: "" },
+  { id: 3, name: "Client 3", logo: "" },
+  { id: 4, name: "Client 4", logo: "" },
+  { id: 5, name: "Client 5", logo: "" },
+  { id: 6, name: "Client 6", logo: "" }
 ];

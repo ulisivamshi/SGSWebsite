@@ -1,9 +1,8 @@
 import React from 'react';
-import { Gamepad2, Twitter, Linkedin, Instagram, MessageCircle } from 'lucide-react';
+import { Twitter, Linkedin, Instagram, MessageCircle } from 'lucide-react';
 import { studioInfo, navLinks, socialLinks } from '../data/mock';
 
 const iconComponents = {
-  twitter: Twitter,
   linkedin: Linkedin,
   instagram: Instagram,
   messageCircle: MessageCircle
@@ -29,8 +28,12 @@ export const Footer = () => {
           {/* Brand */}
           <div className="md:col-span-2">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center shadow-lg shadow-purple-500/50">
-                <Gamepad2 className="w-7 h-7 text-white" />
+              <div className="w-12 h-12 rounded-xl flex items-center justify-center">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_mobile-game-studio-21/artifacts/ahzde3lv_unnamed.png" 
+                  alt="Stubborn Gaming Studios"
+                  className="w-12 h-12 object-contain"
+                />
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white">Stubborn Gaming</h3>

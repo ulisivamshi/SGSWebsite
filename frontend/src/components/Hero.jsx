@@ -72,8 +72,8 @@ export const Hero = () => {
           {/* Stats */}
           <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
             {[
-              { label: 'Games Published', value: '1+' },
-              { label: 'Total Downloads', value: '500K+' },
+              { label: 'Games Published', value: '60+' },
+              { label: 'Total Downloads', value: '10M+' },
               { label: 'Active Players', value: '100K+' },
               { label: 'Countries', value: '50+' }
             ].map((stat, index) => (

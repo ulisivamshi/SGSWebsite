@@ -1,6 +1,6 @@
 import React from 'react';
-import { Smartphone, Download, Star, ExternalLink, Apple } from 'lucide-react';
-import { games } from '../data/mock';
+import { Download, Star, ExternalLink, Apple, Store } from 'lucide-react';
+import { games, storeLinks } from '../data/mock';
 import { Button } from './ui/button';
 import { Badge } from './ui/badge';
 
@@ -25,20 +25,30 @@ export const Games = () => {
         </div>
 
         {/* Games Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto mb-12">
           {games.map((game, index) => (
             <div 
               key={game.id}
               className="group bg-gradient-to-br from-gray-800/80 to-gray-900/80 backdrop-blur-sm border border-gray-700 rounded-3xl overflow-hidden hover:border-purple-500/50 transition-all duration-300 hover:shadow-2xl hover:shadow-purple-500/20 hover:transform hover:-translate-y-2"
             >
-              {/* Game Icon/Image Placeholder */}
-              <div className="relative h-48 bg-gradient-to-br from-purple-600/30 via-pink-600/30 to-blue-600/30 flex items-center justify-center overflow-hidden">
+              {/* Game Icon/Image */}
+              <div className="relative h-48 bg-gradient-to-br from-purple-600/20 via-pink-600/20 to-blue-600/20 flex items-center justify-center overflow-hidden">
                 <div className="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent opacity-60"></div>
-                <Smartphone className="w-20 h-20 text-white/60 relative z-10" />
+                {game.icon ? (
+                  <img 
+                    src={game.icon} 
+                    alt={game.name}
+                    className="w-32 h-32 object-cover rounded-2xl relative z-10 shadow-lg group-hover:scale-110 transition-transform duration-300"
+                  />
+                ) : (
+                  <div className="w-32 h-32 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center relative z-10">
+                    <span className="text-white text-2xl font-bold">{game.name[0]}</span>
+                  </div>
+                )}
                 {game.featured && (
                   <div className="absolute top-4 right-4 z-20">
                     <Badge className="bg-gradient-to-r from-yellow-500 to-orange-500 text-white border-0">
-                      Featured
+                      ⭐ Featured
                     </Badge>
                   </div>
                 )}
@@ -46,10 +56,10 @@ export const Games = () => {
 
               {/* Game Info */}
               <div className="p-6">
-                <h3 className="text-2xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors duration-300">
+                <h3 className="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors duration-300 line-clamp-1">
                   {game.name}
                 </h3>
-                <p className="text-gray-400 mb-4 line-clamp-3">
+                <p className="text-gray-400 mb-4 text-sm line-clamp-3 leading-relaxed">
                   {game.description}
                 </p>
 
@@ -73,7 +83,7 @@ export const Games = () => {
                     <Badge 
                       key={idx}
                       variant="outline"
-                      className="border-purple-500/50 text-purple-400"
+                      className="border-purple-500/50 text-purple-400 text-xs"
                     >
                       {platform}
                     </Badge>
@@ -81,44 +91,49 @@ export const Games = () => {
                 </div>
 
                 {/* Store Links */}
-                {game.featured ? (
-                  <div className="flex gap-2">
-                    <Button 
-                      size="sm"
-                      className="flex-1 bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white border-0"
-                      onClick={() => window.open(game.playStoreLink, '_blank')}
-                    >
-                      <Smartphone className="w-4 h-4 mr-2" />
-                      Play Store
-                    </Button>
-                    <Button 
-                      size="sm"
-                      className="flex-1 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white border-0"
-                      onClick={() => window.open(game.appStoreLink, '_blank')}
-                    >
-                      <Apple className="w-4 h-4 mr-2" />
-                      App Store
-                    </Button>
-                  </div>
-                ) : (
+                <div className="flex gap-2">
                   <Button 
-                    variant="outline"
-                    className="w-full border-gray-600 text-gray-400 hover:border-purple-500 hover:text-purple-400 hover:bg-purple-500/10"
-                    disabled
+                    size="sm"
+                    className="flex-1 bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white border-0 text-xs"
+                    onClick={() => window.open(game.playStoreLink, '_blank')}
                   >
-                    Coming Soon
+                    <Store className="w-3 h-3 mr-1" />
+                    Play
                   </Button>
-                )}
+                  <Button 
+                    size="sm"
+                    className="flex-1 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white border-0 text-xs"
+                    onClick={() => window.open(game.appStoreLink, '_blank')}
+                  >
+                    <Apple className="w-3 h-3 mr-1" />
+                    iOS
+                  </Button>
+                </div>
               </div>
             </div>
           ))}
         </div>
 
-        {/* More Games Coming */}
-        <div className="text-center mt-12">
-          <p className="text-gray-400 text-lg">
-            More exciting games are in development. Stay tuned!
-          </p>
+        {/* Store Account Links */}
+        <div className="flex flex-col sm:flex-row gap-6 justify-center items-center max-w-2xl mx-auto">
+          <Button 
+            size="lg"
+            className="w-full sm:w-auto bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white px-8 py-6 text-base rounded-2xl shadow-lg shadow-green-500/30 hover:shadow-green-500/50 transition-all duration-300 transform hover:scale-105 group"
+            onClick={() => window.open(storeLinks.playStore, '_blank')}
+          >
+            <Store className="w-5 h-5 mr-2" />
+            View All Games on Play Store
+            <ExternalLink className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+          </Button>
+          <Button 
+            size="lg"
+            className="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white px-8 py-6 text-base rounded-2xl shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 transition-all duration-300 transform hover:scale-105 group"
+            onClick={() => window.open(storeLinks.appStore, '_blank')}
+          >
+            <Apple className="w-5 h-5 mr-2" />
+            View All Games on App Store
+            <ExternalLink className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+          </Button>
         </div>
       </div>
     </section>

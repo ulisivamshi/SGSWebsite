@@ -52,14 +52,6 @@ export const Services = () => {
                 <p className="text-gray-400 leading-relaxed group-hover:text-gray-300 transition-colors duration-300">
                   {service.description}
                 </p>
-
-                {/* Hover indicator */}
-                <div className="mt-6 flex items-center gap-2 text-transparent group-hover:text-purple-400 transition-all duration-300">
-                  <span className="text-sm font-medium">Learn more</span>
-                  <svg className="w-4 h-4 transform translate-x-0 group-hover:translate-x-2 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                  </svg>
-                </div>
               </div>
             );
           })}
