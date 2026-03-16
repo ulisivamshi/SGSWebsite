@@ -96,10 +96,10 @@ export const Footer = () => {
               © 2026 Stubborn Gaming Studios. All rights reserved.
             </p>
             <div className="flex gap-6 text-sm">
-              <a href="#" className="text-gray-500 hover:text-purple-400 transition-colors duration-200">
+              <a href="/privacy-policy" className="text-gray-500 hover:text-purple-400 transition-colors duration-200">
                 Privacy Policy
               </a>
-              <a href="#" className="text-gray-500 hover:text-purple-400 transition-colors duration-200">
+              <a href="/privacy-policy" className="text-gray-500 hover:text-purple-400 transition-colors duration-200">
                 Terms of Service
               </a>
             </div>
