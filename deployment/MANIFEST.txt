@@ -1,0 +1,32 @@
+Deployment Package Contents
+Generated: Mon Mar 16 18:42:27 UTC 2026
+
+Files:
+- frontend.tar.gz (Frontend React application)
+- backend.tar.gz (Backend FastAPI application)
+- HOSTINGER_DEPLOYMENT_GUIDE.md (Complete deployment instructions)
+- quick-start.sh (Quick extraction script)
+- env-template.txt (Environment variables template)
+- pre-deployment-checklist.md (Pre-deployment checklist)
+- MANIFEST.txt (This file)
+
+Package Sizes:
+-rw-r--r-- 1 root root 1.7K Mar 16 18:42 /app/deployment/backend.tar.gz
+-rw-r--r-- 1 root root 249K Mar 16 18:42 /app/deployment/frontend.tar.gz
+
+Instructions:
+1. Download entire deployment/ directory to your local computer
+2. Read HOSTINGER_DEPLOYMENT_GUIDE.md completely before starting
+3. Follow pre-deployment-checklist.md
+4. Keep Emergent deployment as backup during migration
+
+Support:
+- If anything goes wrong, your Emergent deployment is still running
+- You can always rollback to Emergent
+- Hostinger support is available 24/7
+
+Application Details:
+- Tech Stack: React + FastAPI + MongoDB
+- Frontend Port: 80/443 (via Nginx)
+- Backend Port: 8001 (internal)
+- Database: MongoDB on localhost:27017

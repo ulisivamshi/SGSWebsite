@@ -1,0 +1,20 @@
+===========================================
+Environment Variables Template
+===========================================
+
+Frontend (.env in frontend/ directory):
+-------------------------------------------
+REACT_APP_BACKEND_URL=https://stubborngamingstudios.com
+WDS_SOCKET_PORT=443
+ENABLE_HEALTH_CHECK=false
+
+Backend (.env in backend/ directory):
+-------------------------------------------
+DB_NAME=stubborn_gaming_prod
+CORS_ORIGINS=https://stubborngamingstudios.com,https://www.stubborngamingstudios.com
+MONGO_URL=mongodb://localhost:27017/
+
+IMPORTANT NOTES:
+- Replace stubborngamingstudios.com with your actual domain
+- Keep MONGO_URL as localhost if MongoDB is on same server
+- Update CORS_ORIGINS with your actual domain(s)
