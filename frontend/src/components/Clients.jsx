@@ -22,17 +22,20 @@ export const Clients = () => {
         </div>
 
         {/* Clients Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-6xl mx-auto">
           {clients.map((client) => (
-            <div 
+            <a
               key={client.id}
-              className="group bg-gradient-to-br from-gray-800/50 to-gray-900/50 backdrop-blur-sm border border-gray-700 rounded-2xl p-8 flex items-center justify-center hover:border-purple-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/20 hover:transform hover:-translate-y-2 min-h-[150px]"
+              href={client.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group bg-gradient-to-br from-gray-800/50 to-gray-900/50 backdrop-blur-sm border border-gray-700 rounded-2xl p-8 flex items-center justify-center hover:border-purple-500/50 transition-all duration-300 hover:shadow-xl hover:shadow-purple-500/20 hover:transform hover:-translate-y-2 min-h-[150px] cursor-pointer"
             >
               {client.logo ? (
                 <img 
                   src={client.logo} 
                   alt={client.name}
-                  className="max-w-full max-h-20 object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
+                  className="max-w-full max-h-24 w-full h-full object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
                 />
               ) : (
                 <div className="text-center">
@@ -44,7 +47,7 @@ export const Clients = () => {
                   </p>
                 </div>
               )}
-            </div>
+            </a>
           ))}
         </div>
 

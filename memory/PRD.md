@@ -84,3 +84,22 @@ Create a modern responsive website for a mobile game development studio called S
 - Social media links updated (Twitter removed)
 - Location updated to Hyderabad, India
 - Company logo successfully integrated
+
+## Latest Update (Store Badges & Real Clients)
+
+### Store Badges Updated
+- Individual game cards now use official Play Store and App Store icon badges
+- "View All Games" buttons use official full-size store badges
+- All badges use the official brand assets from Google and Apple
+
+### Clients Added
+1. **Isha Foundation** - Yoga and spiritual organization
+2. **Elevage Gaming** - Gaming company
+3. **Voodoo** - Top mobile game publisher (8B downloads, 150M MAU)
+4. **Crazy Labs** - Top #3 mobile game publisher (7B downloads, 250M MAU)
+
+### Client Section Features
+- 4-column grid layout (2 on mobile, 4 on desktop)
+- Logos displayed in grayscale, color on hover
+- Clickable cards linking to client websites
+- Professional hover animations and effects

@@ -121,10 +121,28 @@ export const navLinks = [
 ];
 
 export const clients = [
-  { id: 1, name: "Client 1", logo: "" },
-  { id: 2, name: "Client 2", logo: "" },
-  { id: 3, name: "Client 3", logo: "" },
-  { id: 4, name: "Client 4", logo: "" },
-  { id: 5, name: "Client 5", logo: "" },
-  { id: 6, name: "Client 6", logo: "" }
+  { 
+    id: 1, 
+    name: "Isha Foundation", 
+    logo: "https://www.yogaiya.in/wp-content/uploads/2018/08/Isha-Foundtion.jpg",
+    url: "https://isha.sadhguru.org/"
+  },
+  { 
+    id: 2, 
+    name: "Elevage Gaming", 
+    logo: "https://instagram.fvtz3-2.fna.fbcdn.net/v/t51.2885-19/130702789_219749176392140_2465427794465410329_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=instagram.fvtz3-2.fna.fbcdn.net&_nc_cat=108&_nc_oc=Q6cZ2QGzH_e5KZz-ds5JA5D2q0T5QPCphvVknHRj5oG1kGHziw0s4dJZD75cPm1MlitGYEk&_nc_ohc=-zHvBx_UhGAQ7kNvwFWMtUr&_nc_gid=HMLmt3xAmMkA6ZXjJtB7zw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfxQ2RcYyhDoL0tRMrFL1VnMjtXAKUZgmqeSS45BbVT6Wg&oe=69BE0CE3&_nc_sid=8b3546",
+    url: "https://www.instagram.com/elevagegaming/"
+  },
+  { 
+    id: 3, 
+    name: "Voodoo", 
+    logo: "https://framerusercontent.com/images/al6F4mpYMhTnVJxXx5tKmh0O6MQ.jpg",
+    url: "https://voodoo.io/"
+  },
+  { 
+    id: 4, 
+    name: "Crazy Labs", 
+    logo: "https://www.crazylabs.com/wp-content/uploads/2022/03/logo-shrimpy-jar.svg",
+    url: "https://www.crazylabs.com/"
+  }
 ];

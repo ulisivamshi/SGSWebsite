@@ -1,5 +1,5 @@
 import React from 'react';
-import { Download, Star, ExternalLink, Apple, Store } from 'lucide-react';
+import { Download, Star } from 'lucide-react';
 import { games, storeLinks } from '../data/mock';
 import { Button } from './ui/button';
 import { Badge } from './ui/badge';
@@ -94,19 +94,25 @@ export const Games = () => {
                 <div className="flex gap-2">
                   <Button 
                     size="sm"
-                    className="flex-1 bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white border-0 text-xs"
+                    className="flex-1 bg-transparent hover:bg-white/5 border-0 p-0 h-auto"
                     onClick={() => window.open(game.playStoreLink, '_blank')}
                   >
-                    <Store className="w-3 h-3 mr-1" />
-                    Play
+                    <img 
+                      src="https://customer-assets.emergentagent.com/job_mobile-game-studio-21/artifacts/a21nyyf5_google-play.png"
+                      alt="Get it on Google Play"
+                      className="h-10 w-auto object-contain hover:scale-105 transition-transform duration-200"
+                    />
                   </Button>
                   <Button 
                     size="sm"
-                    className="flex-1 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white border-0 text-xs"
+                    className="flex-1 bg-transparent hover:bg-white/5 border-0 p-0 h-auto"
                     onClick={() => window.open(game.appStoreLink, '_blank')}
                   >
-                    <Apple className="w-3 h-3 mr-1" />
-                    iOS
+                    <img 
+                      src="https://customer-assets.emergentagent.com/job_mobile-game-studio-21/artifacts/0b7icpre_app-store.png"
+                      alt="Download on the App Store"
+                      className="h-10 w-auto object-contain hover:scale-105 transition-transform duration-200"
+                    />
                   </Button>
                 </div>
               </div>
@@ -115,24 +121,28 @@ export const Games = () => {
         </div>
 
         {/* Store Account Links */}
-        <div className="flex flex-col sm:flex-row gap-6 justify-center items-center max-w-2xl mx-auto">
+        <div className="flex flex-col sm:flex-row gap-6 justify-center items-center max-w-4xl mx-auto">
           <Button 
             size="lg"
-            className="w-full sm:w-auto bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white px-8 py-6 text-base rounded-2xl shadow-lg shadow-green-500/30 hover:shadow-green-500/50 transition-all duration-300 transform hover:scale-105 group"
+            className="w-full sm:w-auto bg-transparent hover:bg-white/5 border-0 p-0 h-auto transition-all duration-300 transform hover:scale-105"
             onClick={() => window.open(storeLinks.playStore, '_blank')}
           >
-            <Store className="w-5 h-5 mr-2" />
-            View All Games on Play Store
-            <ExternalLink className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+            <img 
+              src="https://customer-assets.emergentagent.com/job_mobile-game-studio-21/artifacts/ote38ycm_GetItOnGooglePlay_Badge_Web_color_English.png"
+              alt="Get it on Google Play"
+              className="h-16 w-auto object-contain"
+            />
           </Button>
           <Button 
             size="lg"
-            className="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white px-8 py-6 text-base rounded-2xl shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 transition-all duration-300 transform hover:scale-105 group"
+            className="w-full sm:w-auto bg-transparent hover:bg-white/5 border-0 p-0 h-auto transition-all duration-300 transform hover:scale-105"
             onClick={() => window.open(storeLinks.appStore, '_blank')}
           >
-            <Apple className="w-5 h-5 mr-2" />
-            View All Games on App Store
-            <ExternalLink className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+            <img 
+              src="https://customer-assets.emergentagent.com/job_mobile-game-studio-21/artifacts/u47hkt7g_Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
+              alt="Download on the App Store"
+              className="h-16 w-auto object-contain"
+            />
           </Button>
         </div>
       </div>
